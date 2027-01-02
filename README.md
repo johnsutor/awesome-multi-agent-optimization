@@ -29,6 +29,8 @@ A collection of papers and libraries for performing multi-agent optimization. Al
 
 - [2025-11-14] MALBO: Optimizing LLM-Based Multi-Agent Teams via Multi-Objective Bayesian Optimization [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2511.11788)
 
+- [2025-09-19] Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2509.16457) [![GitHub](https://img.shields.io/github/stars/HATS-ICT/PersonaEvolve.svg?style=social&label=Star)](https://github.com/HATS-ICT/PersonaEvolve)
+
 - [2025-07-04] EvoAgentX: An Automated Framework for Evolving Agentic Workflows [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2507.03616) [![GitHub](https://img.shields.io/github/stars/EvoAgentX/EvoAgentX.svg?style=social&label=Star)](https://github.com/EvoAgentX/EvoAgentX)
 
 - [2025-05-29] OWL: Optimized Workforce Learning for General Multi-Agent Assistance in Real-World Task Automation [![arXiv](https://img.shields.io/badge/arXiv-b31b1b.svg)](https://arxiv.org/abs/2505.23885) [![GitHub](https://img.shields.io/github/stars/camel-ai/owl.svg?style=social&label=Star)](https://github.com/camel-ai/owl)
